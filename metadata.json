@@ -1,0 +1,6 @@
+{
+  "name": "SnapAction",
+  "description": "AI Screenshot-to-Action Organizer that turns uploaded screenshots into structured, actionable cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

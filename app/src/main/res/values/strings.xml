@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">SnapAction</string>
+    <string name="app_tagline">AI Screenshot-to-Action Organizer</string>
+    <string name="search_placeholder">Search titles, codes, categories, or notes…</string>
+    <string name="action_upload_screenshot">Upload Screenshot</string>
+    <string name="action_load_sample">Load Sample</string>
+    <string name="demo_ai_banner_title">Sample AI Mode Active</string>
+    <string name="demo_ai_banner_body">AI analysis currently returns sample responses. Live Gemini Vision in AI Studio Android apps requires enabling Firebase AI Logic.</string>
+    <string name="badge_sample_ai">Sample AI · Requires Firebase</string>
+    <string name="badge_auto_expire_24h">Auto-deletes in 24h</string>
+    <string name="badge_kept_forever">Kept Forever</string>
+    <string name="action_keep_forever">Keep Forever</string>
+    <string name="action_allow_auto_expire">Auto-expire</string>
+    <string name="action_download_ics">Download Reminder (.ics)</string>
+    <string name="action_delete_card">Delete</string>
+    <string name="empty_state_title">Turn screenshots into instant actions</string>
+    <string name="empty_state_subtitle">Upload a boarding pass, utility bill, Wi-Fi card, recipe, or note—or load a sample screenshot to try it right now.</string>
+    <string name="empty_search_title">No matching screenshots</string>
+    <string name="empty_search_subtitle">Try clearing your search or switching category filters.</string>
+    <string name="analyzing_screenshot">Extracting actions from screenshot…</string>
+    <string name="copied_confirmation">Copied %1$s to clipboard</string>
+    <string name="ics_saved_confirmation">Saved calendar reminder (.ics)</string>
+    <string name="deleted_confirmation">Removed screenshot card</string>
+    <string name="cd_thumbnail_preview">Preview screenshot for %1$s</string>
+    <string name="cd_close_viewer">Close full-screen preview</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_delete_item">Delete %1$s</string>
+</resources>
